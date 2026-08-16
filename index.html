@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Gold Gym | 15 August Special Offer</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans Bengali","Segoe UI",Arial,sans-serif;background:#050505;color:#fff;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 20% 20%,rgba(255,153,0,.14),transparent 28%),radial-gradient(circle at 80% 70%,rgba(255,193,7,.10),transparent 30%);z-index:-2}
+#particles{position:fixed;inset:0;pointer-events:none;z-index:5}
+.particle{position:absolute;border-radius:50%;background:#ffc107;box-shadow:0 0 12px #ffc107;animation:float linear infinite}
+@keyframes float{0%{transform:translateY(110vh);opacity:0}20%{opacity:1}100%{transform:translateY(-10vh);opacity:0}}
+nav{position:fixed;top:0;left:0;width:100%;z-index:100;padding:14px 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(0,0,0,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,193,7,.3)}
+.logo{font-size:24px;font-weight:900;color:#ffc107}.logo span{color:#fff}
+nav a{color:#fff;text-decoration:none;margin-left:22px;font-weight:700}nav a:hover{color:#ffc107}
+.marquee{position:fixed;top:62px;width:100%;z-index:90;background:linear-gradient(90deg,#ff6f00,#ffc107,#ff6f00);color:#000;border-bottom:2px solid #fff;font-weight:900;box-shadow:0 5px 25px rgba(255,193,7,.3)}
+.marquee marquee{padding:8px;font-size:16px}
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:150px 20px 70px}
+.hero-content{max-width:1000px;animation:enter 1.1s ease}
+@keyframes enter{from{opacity:0;transform:translateY(45px)}to{opacity:1;transform:translateY(0)}}
+.flag{font-size:72px;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.1)}}
+.badge{display:inline-block;margin:15px 0;padding:9px 22px;border-radius:50px;background:linear-gradient(90deg,#ff6f00,#ffc107);color:#000;font-weight:900;box-shadow:0 0 25px rgba(255,193,7,.5)}
+h1{font-size:clamp(45px,9vw,95px);line-height:1;font-weight:1000}.gold{color:#ffc107;text-shadow:0 0 15px #ffc107,0 0 40px rgba(255,193,7,.4)}
+.hero h2{margin-top:22px;font-size:clamp(28px,5vw,48px)}
+.hero p{max-width:750px;margin:24px auto;color:#ddd;font-size:19px;line-height:1.8}
+.price{font-size:78px;font-weight:1000;color:#ffc107;text-shadow:0 0 20px rgba(255,193,7,.6);animation:price 1.8s infinite}
+@keyframes price{50%{transform:scale(1.06)}}
+.price small{font-size:24px;color:#fff}.old{text-decoration:line-through;color:#999}
+.btn{display:inline-block;margin-top:28px;padding:15px 36px;border-radius:50px;background:linear-gradient(90deg,#ff8f00,#ffc107);color:#000;text-decoration:none;font-weight:900;font-size:18px;transition:.3s;box-shadow:0 10px 35px rgba(255,193,7,.3)}
+.btn:hover{transform:translateY(-5px) scale(1.04);box-shadow:0 15px 45px rgba(255,193,7,.5)}
+section{padding:85px 7%}.title{text-align:center;font-size:44px;margin-bottom:45px}.title span{color:#ffc107}
+.cards{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{padding:35px 25px;text-align:center;border-radius:20px;background:linear-gradient(145deg,#181818,#080808);border:1px solid rgba(255,193,7,.25);transition:.4s}
+.card:hover{transform:translateY(-10px);border-color:#ffc107;box-shadow:0 20px 45px rgba(255,193,7,.15)}
+.icon{font-size:52px;margin-bottom:18px}.card h3{color:#ffc107;font-size:24px;margin-bottom:12px}.card p{color:#ccc;line-height:1.8}
+.countdown-area{text-align:center;background:linear-gradient(#080808,#151515,#080808)}
+.countdown{display:flex;justify-content:center;gap:18px;flex-wrap:wrap}.time{width:115px;padding:18px 10px;border-radius:15px;background:#111;border:1px solid #333}.time strong{display:block;color:#ffc107;font-size:40px}.time span{color:#aaa}
+.puja{max-width:900px;margin:auto;padding:45px 28px;text-align:center;border-radius:28px;background:linear-gradient(135deg,rgba(255,193,7,.12),rgba(255,255,255,.03));border:1px solid rgba(255,193,7,.3)}
+.puja h2{color:#ffc107;font-size:40px;margin-bottom:18px}.puja p{color:#ddd;font-size:18px;line-height:1.9}
+.join{text-align:center}.join-box{max-width:850px;margin:auto;padding:50px 25px;border-radius:30px;background:linear-gradient(135deg,#ffc107,#ff8f00);color:#000;box-shadow:0 20px 60px rgba(255,174,0,.2)}
+.join-box h2{font-size:42px;margin-bottom:12px}.join-box p{font-size:18px}.join-box .btn{background:#000;color:#ffc107;box-shadow:none}
+footer{padding:30px 20px;text-align:center;background:#020202;border-top:1px solid #222;color:#999}footer strong{color:#ffc107}
+.firework{position:fixed;width:7px;height:7px;border-radius:50%;background:#ffc107;z-index:200;pointer-events:none;animation:boom 1s ease-out forwards}
+@keyframes boom{to{transform:scale(35);opacity:0}}
+@media(max-width:800px){nav{padding:12px 18px}.links{display:none}.logo{font-size:19px}.marquee{top:56px}.marquee marquee{font-size:13px}.hero{padding-top:135px}.flag{font-size:55px}.hero p{font-size:16px}.price{font-size:58px}.cards{grid-template-columns:1fr}.title{font-size:34px}section{padding:70px 20px}.puja h2,.join-box h2{font-size:32px}}
+</style>
+</head>
+<body>
+<div id="particles"></div>
+
+<nav>
+  <div class="logo">THE <span>GOLD GYM</span> 🏋️</div>
+  <div class="links">
+    <a href="#offer">Offer</a>
+    <a href="#benefits">Benefits</a>
+    <a href="#join">Join Now</a>
+  </div>
+</nav>
+
+<div class="marquee">
+<marquee behavior="scroll" direction="left" scrollamount="8">
+🇮🇳 স্বাধীনতা দিবসের বিশেষ অফার 🇮🇳 &nbsp;&nbsp; 🔥 আগস্ট + সেপ্টেম্বর মাত্র ₹400/মাস &nbsp;&nbsp; 🎉 The Gold Gym Special Offer &nbsp;&nbsp; 💪 Keep Training Hard!
+</marquee>
+</div>
+
+<section class="hero">
+<div class="hero-content">
+  <div class="flag">🇮🇳</div>
+  <div class="badge">🇮🇳 15 AUGUST SPECIAL OFFER 🇮🇳</div>
+  <h1>THE GOLD <span class="gold">GYM</span></h1>
+  <h2>বিশেষ ১৫ই আগস্ট অফার 🎉</h2>
+  <p>স্বাধীনতা দিবস এবং আসন্ন দুর্গাপূজা উপলক্ষে আমাদের নিয়মিত ও dedicated সদস্যদের জন্য নিয়ে এসেছি বিশেষ fitness offer।</p>
+  <div class="price">₹400 <small>/ মাস</small></div>
+  <div class="old">আগের মূল্য ₹500 / মাস</div>
+  <a class="btn" href="#join">🔥 JOIN NOW</a>
+</div>
+</section>
+
+<section id="offer">
+<h2 class="title">🎉 <span>বিশেষ অফার</span></h2>
+<div class="cards">
+  <div class="card"><div class="icon">💰</div><h3>মাত্র ₹400</h3><p>আগস্ট ও সেপ্টেম্বর মাসের জন্য বিশেষ মাসিক ফি মাত্র ₹400।</p></div>
+  <div class="card"><div class="icon">🏋️‍♂️</div><h3>Train Hard</h3><p>আপনার fitness goal থেকে বিরতি নেবেন না। নিয়মিত workout করুন।</p></div>
+  <div class="card"><div class="icon">🎊</div><h3>Puja Special</h3><p>এটি শুধু শুরু! সামনে আসছে আরও বড় Durga Puja Special Offer।</p></div>
+</div>
+</section>
+
+<section class="countdown-area">
+<h2 class="title">⏰ <span>OFFER COUNTDOWN</span></h2>
+<div class="countdown">
+  <div class="time"><strong id="days">00</strong><span>দিন</span></div>
+  <div class="time"><strong id="hours">00</strong><span>ঘণ্টা</span></div>
+  <div class="time"><strong id="minutes">00</strong><span>মিনিট</span></div>
+  <div class="time"><strong id="seconds">00</strong><span>সেকেন্ড</span></div>
+</div>
+</section>
+
+<section id="benefits">
+<h2 class="title">💪 <span>BIG NEWS AHEAD</span></h2>
+<div class="puja">
+  <h2>🎉 দুর্গাপূজা স্পেশাল</h2>
+  <p>এই বিশেষ অফারটি শুধু শুরু। খুব শীঘ্রই আমরা নিয়ে আসছি আরও বড় এবং আকর্ষণীয় <strong>Durga Puja Special Offer</strong>। তাই নিয়মিত জিম করুন, নিজের fitness goal ধরে রাখুন এবং আমাদের পরবর্তী ঘোষণার জন্য অপেক্ষা করুন।</p>
+  <br><strong>🔥 KEEP TRAINING HARD! 🔥</strong>
+</div>
+</section>
+
+<section class="join" id="join">
+<div class="join-box">
+  <h2>🏋️‍♂️ READY TO JOIN?</h2>
+  <p>আজই The Gold Gym-এর সঙ্গে আপনার fitness journey শুরু করুন।</p>
+  <!-- CHANGE THIS NUMBER TO YOUR REAL WHATSAPP NUMBER -->
+  <a class="btn" href="https://wa.me/919999999999" target="_blank">📲 WHATSAPP / JOIN NOW</a>
+</div>
+</section>
+
+<footer>
+<p>© 2026 <strong>The Gold Gym</strong> — All Rights Reserved.</p>
+<p style="margin-top:8px">💪 Train Hard • Stay Strong • Stay Fit 💪</p>
+</footer>
+
+<script>
+const particleBox=document.getElementById("particles");
+for(let i=0;i<45;i++){
+  const p=document.createElement("div");
+  p.className="particle";
+  const s=2+Math.random()*5;
+  p.style.width=s+"px";p.style.height=s+"px";
+  p.style.left=Math.random()*100+"%";
+  p.style.animationDuration=(5+Math.random()*8)+"s";
+  p.style.animationDelay=Math.random()*8+"s";
+  particleBox.appendChild(p);
+}
+
+const offerEnd=new Date("2026-09-30T23:59:59+05:30").getTime();
+function countdown(){
+  const d=offerEnd-Date.now();
+  if(d<=0)return;
+  document.getElementById("days").textContent=String(Math.floor(d/86400000)).padStart(2,"0");
+  document.getElementById("hours").textContent=String(Math.floor((d%86400000)/3600000)).padStart(2,"0");
+  document.getElementById("minutes").textContent=String(Math.floor((d%3600000)/60000)).padStart(2,"0");
+  document.getElementById("seconds").textContent=String(Math.floor((d%60000)/1000)).padStart(2,"0");
+}
+countdown();setInterval(countdown,1000);
+
+function firework(){
+  const f=document.createElement("div");
+  f.className="firework";
+  f.style.left=Math.random()*100+"vw";
+  f.style.top=(15+Math.random()*55)+"vh";
+  document.body.appendChild(f);
+  setTimeout(()=>f.remove(),1000);
+}
+setInterval(firework,2500);
+</script>
+</body>
+</html>
